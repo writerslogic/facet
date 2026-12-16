@@ -27,7 +27,7 @@ cause is a bug in Facet itself.
 
 Open a private advisory via
 [GitHub Security Advisories](https://github.com/writerslogic/facet/security/advisories/new),
-or email **admin@writerslogic.com**.
+or email **security@writerslogic.com**.
 
 Please include:
 
