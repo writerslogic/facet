@@ -246,3 +246,11 @@ obligation. Full terms: **[TRADEMARK.md](./TRADEMARK.md)**.
 
 Commercial licensing (hosted/OEM use without AGPL obligations, white-label, warranty and support):
 **[LICENSING.md](./LICENSING.md)** — licensing@writerslogic.com.
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
