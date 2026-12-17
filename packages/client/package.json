@@ -32,7 +32,7 @@
 		"check:package": "publint && attw --pack . --ignore-rules cjs-resolves-to-esm"
 	},
 	"devDependencies": {
-		"@arethetypeswrong/cli": "0.18.5",
+		"@arethetypeswrong/cli": "0.18.6",
 		"@facet/shared": "workspace:*",
 		"publint": "0.3.25",
 		"tsup": "8.5.1",
