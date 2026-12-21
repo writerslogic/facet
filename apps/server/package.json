@@ -29,10 +29,10 @@
 	"dependencies": {
 		"@facet/shared": "workspace:*",
 		"@facet/trust": "workspace:*",
-		"@hono/valibot-validator": "0.6.2",
+		"@hono/valibot-validator": "0.6.3",
 		"drizzle-orm": "0.45.4",
-		"hono": "4.13.26",
-		"isbot": "5.2.5",
+		"hono": "4.13.27",
+		"isbot": "5.2.6",
 		"valibot": "1.6.0"
 	},
 	"devDependencies": {
